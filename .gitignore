@@ -1,0 +1,8 @@
+build/
+bin/
+obj/
+__pycache__/
+crash.log
+dist/*
+!dist/Landingz.exe
+3d models/

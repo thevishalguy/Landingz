@@ -1,0 +1,4 @@
+# cmd.exe needs the line endings kept as they are
+*.bat -text
+*.bin binary
+*.exe binary
